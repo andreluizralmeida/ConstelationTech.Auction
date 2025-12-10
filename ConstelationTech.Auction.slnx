@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/Tests/">
+    <Project Path="Auction.IntegrationTest/Auction.IntegrationTest.csproj" />
+  </Folder>
+  <Project Path="Auction.AuctionService/Auction.AuctionService.csproj" />
+  <Project Path="Auction.LotService/Auction.LotService.csproj" />
+  <Project Path="ConstelationTech.Auction.Domain/Auction.Domain.csproj" />
+  <Project Path="ConstelationTech.Auction.VehicleService/Auction.VehicleService.csproj" />
+</Solution>

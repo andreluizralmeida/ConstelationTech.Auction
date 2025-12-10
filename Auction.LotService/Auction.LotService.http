@@ -1,0 +1,6 @@
+@Auction.LotService_HostAddress = http://localhost:5251
+
+GET {{Auction.LotService_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
